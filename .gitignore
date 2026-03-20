@@ -1,0 +1,17 @@
+# Ignore everything
+/*
+
+# Allow the playground_ module
+!/playground_/
+
+# Allow root project configuration files so the project remains openable
+!/.gitignore
+!/build.gradle
+!/settings.gradle
+!/gradle.properties
+!/gradle/
+!/gradlew
+!/gradlew.bat
+
+# Ignore build directories inside the allowed module
+playground_/build/
